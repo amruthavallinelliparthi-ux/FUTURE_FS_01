@@ -68,39 +68,19 @@ Deployment Platforms
 - Vercel
 
 ---
-
- Project Structure
-
-portfolio-website/
-│
-├── index.html
-├── style.css
-├── script.js
-├── assets/
-│   ├── images/
-│   └── resume/
-│
-├── README.md
-└── favicon.ico
-
----
-
  Website Sections
 
 1. Home
-
 - Professional introduction
 - Profile image
 - Career objective
 
 2. About Me
-
 - Personal background
 - Education details
 - Career goals
 
 3. Skills
-
 - HTML
 - CSS
 - JavaScript
@@ -112,7 +92,6 @@ portfolio-website/
 4. Projects
 
 Showcase of projects with:
-
 - Project title
 - Description
 - Technologies used
@@ -120,35 +99,20 @@ Showcase of projects with:
 - Live demo link
 
 5. Resume
-
 - Downloadable PDF resume
 
 6. Contact
-
 - Contact form
 - Email address
 - LinkedIn profile
 - GitHub profile
-
----
-
-Installation & Setup
-
+---Installation & Setup
 Clone the Repository
-
 git clone https://github.com/your-username/portfolio-website.git
-
 Navigate to Project Folder
-
-cd portfolio-website
-
-Run the Project
-
+cd portfolio-websiteRun the Project
 Simply open:
-
-index.html
-
-in your browser.
+index.htmin your browser.
 
 ---
  Deployment
@@ -224,14 +188,7 @@ GitHub: https://github.com/your-username
 
 LinkedIn: https://linkedin.com/in/your-profile
 
-Email: your-email@example.com
-
----
-
-📜 License
-
+Email:amruthavallinelliparthi@gmail.com
+---License
 This project is created for educational and professional portfolio purposes.
-
----
-
-⭐ If you like this project, consider giving it a star on GitHub.
+If you like this project, consider giving it a star on GitHub.
